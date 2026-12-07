@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicole Gayatri | Sacred. Sensual. Unapologetic.</title>
+<meta name="description" content="Burlesque, ceremony and movement for women ready to stop performing for everyone else. Join Nicole Gayatri's 10-week burlesque program, sacred ceremonies and Costa Rica retreats.">
+<meta name="theme-color" content="#08040d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nicole Gayatri | Sacred. Sensual. Unapologetic.">
+<meta property="og:description" content="Burlesque, ceremony and movement for women ready to stop performing for everyone else.">
+<!-- TODO: when deployed, use the full site URL here (e.g. https://yourname.github.io/repo/assets/water.jpg) -->
+<meta property="og:image" content="assets/water.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jost-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Fonts are bundled in assets/fonts so they always load (no Google Fonts needed). */
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url('assets/fonts/cormorant-garamond-latin-500-italic.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/cormorant-garamond-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-display:swap;src:url('assets/fonts/cormorant-garamond-latin-600-italic.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/cormorant-garamond-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:700;font-display:swap;src:url('assets/fonts/cormorant-garamond-latin-700-italic.woff2') format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:300;font-display:swap;src:url('assets/fonts/jost-latin-300-normal.woff2') format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/jost-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/jost-latin-500-normal.woff2') format('woff2')}
+:root{
+  --void:#08040d; --night:#10071c; --plum:#26103d; --wine:#3a0f33;
+  --orchid:#c2268f; --violet:#6d33d6;
+  --gold:#e2b45f; --gold-hi:#f8e4a6; --gold-deep:#a8782b;
+  --ink:#f6ecdf; --muted:#cfbfdc; --line:rgba(226,180,95,.32);
+  --goldtxt:linear-gradient(105deg,#b8862f 0%,#f9e5a8 24%,#e2b45f 42%,#fff3cf 54%,#c8963f 72%,#f5d98d 100%);
+  --btn:linear-gradient(135deg,#b8892f,#f6e0a0 45%,#d4a24a 70%,#a8782b);
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Jost',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --hh:84px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 6px)}
+body{background:var(--void);color:var(--ink);font:300 1.0625rem/1.75 var(--sans);-webkit-text-size-adjust:100%;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.08;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.strip b,.step::before{font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;letter-spacing:.005em}
+h1{font-size:clamp(2.7rem,7vw,5.4rem)}
+h2{font-size:clamp(2.1rem,5.4vw,3.6rem);margin-bottom:1.1rem}
+h2 em,h1 em{font-style:italic;font-weight:500}
+h3{font-size:1.75rem;margin-bottom:.5rem}
+p{max-width:58ch}
+.gi{font-style:italic;font-weight:500}
+.gold,.hero h1 .l2{padding:.04em .12em .24em;margin:-.04em -.12em -.24em}
+h2.gold{margin-bottom:calc(1.1rem - .24em)}
+.gold{background:var(--goldtxt);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--gold);animation:shimmer 9s ease-in-out infinite}
+@keyframes shimmer{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+.wrap{position:relative;z-index:2;width:min(1140px,100% - 2.5rem);margin-inline:auto}
+section{position:relative;padding:clamp(4.5rem,10vw,8rem) 0;overflow:hidden}
+.eyebrow{display:flex;align-items:center;gap:.9rem;font:500 .76rem/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#fff;margin-bottom:1.3rem}
+.eyebrow::before{content:"";width:34px;height:1px;background:#fff}
+.center .eyebrow{justify-content:center}.center .eyebrow::after{content:"";width:34px;height:1px;background:#fff}
+.lede{font-size:1.22rem;color:var(--muted);font-weight:300}
+.center{text-align:center}.center p{margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#1a0d2b;padding:.6rem 1rem;z-index:200}.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;padding:1rem 1.9rem;border-radius:999px;font:500 .84rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--gold);background:var(--btn);color:#1a0d2b;cursor:pointer;min-height:50px;transition:transform .25s,box-shadow .3s}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 34px rgba(226,180,95,.32)}.btn:hover::after{left:130%}
+.btn.ghost{background:rgba(8,4,13,.25);color:var(--ink);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.btn.ghost:hover{background:rgba(226,180,95,.14)}
+.btns{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.1rem}
+.todo{font-style:italic;color:var(--gold);font-size:.95rem}
+.note{font-size:.85rem;color:var(--muted)}
+/* ===== header ===== */
+header{position:fixed;inset:0 0 auto 0;z-index:60;transition:background .35s,border-color .35s,height .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(8,4,13,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom-color:rgba(226,180,95,.3)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:var(--hh)}
+.brand{display:block;line-height:0}.brand img{height:56px;width:auto;filter:drop-shadow(0 2px 8px rgba(0,0,0,.5))}
+nav ul{list-style:none;display:flex;align-items:center;gap:1.7rem}
+nav a{text-decoration:none;font:500 .76rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:.7rem 0;display:inline-block;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+nav a:not(.btn):hover{color:var(--gold)}
+nav a.btn{padding:.8rem 1.3rem;min-height:44px;font-size:.72rem;text-shadow:none}
+.menu-btn{display:none;background:none;border:0;width:48px;height:48px;cursor:pointer;align-items:center;justify-content:center;margin-left:auto;margin-right:-11px;flex:none}
+.bars,.bars::before,.bars::after{display:block;width:26px;height:2.5px;border-radius:2px;background:var(--goldtxt)}
+.bars{position:relative}.bars::before,.bars::after{content:"";position:absolute;left:0;transition:transform .25s,top .25s}.bars::before{top:-8px}.bars::after{top:8px}
+.menu-btn[aria-expanded="true"] .bars{background:transparent}.menu-btn[aria-expanded="true"] .bars::before{top:0;transform:rotate(45deg)}.menu-btn[aria-expanded="true"] .bars::after{top:0;transform:rotate(-45deg)}
+@media(max-width:1020px){
+  :root{--hh:72px}.brand img{height:46px}
+  .menu-btn{display:flex}
+  .wrap.nav{position:static;width:auto;margin-inline:1.25rem}
+  nav{position:static;width:0}
+  nav ul{position:absolute;top:var(--hh);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#08040d;border-bottom:1px solid var(--line);padding:.4rem 1.5rem 1.3rem;display:none}
+  nav ul.open{display:flex}
+  nav a{padding:1rem 0;font-size:.85rem;border-bottom:1px solid rgba(226,180,95,.18)}
+  nav a.btn{margin-top:1rem;justify-content:center;border-bottom:1.5px solid var(--gold)}
+}
+/* ===== hero ===== */
+.hero{min-height:100svh;display:flex;align-items:flex-end;padding:calc(var(--hh) + 2rem) 0 clamp(3.5rem,8vw,6rem);background:var(--void)}
+.hero .bg{position:absolute;inset:0;z-index:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:drift 28s ease-in-out infinite alternate;transform-origin:50% 35%}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.13)}}
+.hero .bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(0deg,#08040d 4%,rgba(8,4,13,.86) 30%,rgba(8,4,13,.25) 62%,rgba(8,4,13,.55) 100%),
+  radial-gradient(900px 600px at 85% 8%,rgba(194,38,143,.28),transparent 60%),
+  radial-gradient(700px 500px at 0% 70%,rgba(109,51,214,.25),transparent 60%)}
+.hero h1{max-width:13ch;filter:drop-shadow(0 6px 30px rgba(0,0,0,.55))}
+.hero h1 span{display:block}
+.hero h1 .l2{font-style:italic;font-weight:500;background:linear-gradient(105deg,#cfcde0,#fff 30%,#bdbad0 55%,#fff 75%,#a9a6bd);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .lede{margin-top:1.6rem;max-width:46ch;color:#e6d9ef}
+.scrollcue{position:absolute;right:max(1.25rem,calc((100vw - 1140px)/2));bottom:2.2rem;z-index:3;writing-mode:vertical-rl;font:500 .68rem/1 var(--sans);letter-spacing:.35em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:.8rem}
+.scrollcue::after{content:"";width:1px;height:56px;background:linear-gradient(var(--gold),transparent)}
+@media(min-width:900px){.hero .bg img{position:absolute;left:24%;width:76%}.hero .bg::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#08040d 22%,rgba(8,4,13,.7) 40%,transparent 62%)}}
+@media(max-width:700px){.hero .eyebrow{display:none}.scrollcue{display:none}.hero .bg img{height:46%;object-position:34% 50%;animation:none}.hero .bg::after{background:linear-gradient(0deg,#08040d 52%,rgba(8,4,13,.1) 78%,rgba(8,4,13,.5) 100%)}}
+/* ===== trust strip ===== */
+.strip{padding:0;background:linear-gradient(180deg,#08040d,#12081f);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+.strip .it{padding:1.7rem 1rem;text-align:center;border-right:1px solid rgba(226,180,95,.14)}
+.strip .it:nth-child(2n){border-right:0}.strip .it:nth-child(-n+2){border-bottom:1px solid rgba(226,180,95,.14)}
+.strip b{display:block;font:300 clamp(1.7rem,4vw,2.3rem)/1.15 var(--sans);letter-spacing:.02em;color:var(--gold-hi)}
+.strip span{font:400 .7rem/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+@media(min-width:800px){.strip .wrap{grid-template-columns:repeat(4,1fr)}.strip .it{border-bottom:0!important;border-right:1px solid rgba(226,180,95,.14)!important}.strip .it:last-child{border-right:0!important}}
+/* ===== split + arch ===== */
+.split{display:grid;gap:3.6rem;align-items:center}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:5rem}.split.rev>.media{order:2}.split.wl{grid-template-columns:1.05fr .95fr}}
+.arch{position:relative;max-width:460px;margin-inline:auto}
+.arch img{width:100%;aspect-ratio:4/5.2;object-fit:cover;border-radius:999px 999px 20px 20px;position:relative;z-index:1}
+.arch::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--line);border-radius:999px 999px 28px 28px}
+.arch::after{content:"";position:absolute;z-index:0;inset:-40px;background:radial-gradient(closest-side,rgba(194,38,143,.30),transparent);filter:blur(10px)}
+.arch.flip::before{inset:-14px 14px 14px -14px}
+.frame{position:relative}
+.frame img{width:100%;border-radius:180px 180px 12px 12px;position:relative;z-index:1;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.frame::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--line);border-radius:180px 180px 12px 12px}
+.teach{margin-top:2.2rem}.teach img{width:100%;border-radius:12px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.rule{width:120px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:1.6rem 0;position:relative}
+.rule::before{content:"";position:absolute;left:0;top:-4px;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.truths{list-style:none;margin-top:1.8rem;display:grid;gap:1rem}
+.truths li{display:flex;gap:1rem;align-items:flex-start;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:16px;background:rgba(0,0,0,.28);color:var(--ink)}
+.truths li::before{content:"✦";color:var(--gold);flex:none;margin-top:.1rem}
+/* backgrounds */
+.s-oxblood{background:radial-gradient(800px 520px at 100% 0,rgba(194,38,143,.20),transparent 60%),linear-gradient(180deg,#2a0b26,#3b0f2d 60%,#240a22)}
+.s-night{background:radial-gradient(900px 600px at 0 100%,rgba(109,51,214,.22),transparent 60%),var(--night)}
+.s-plum{background:radial-gradient(900px 600px at 100% 0,rgba(194,38,143,.22),transparent 60%),linear-gradient(180deg,#1d0c34,#2a1040 55%,#1a0b30)}
+.s-crimson{background:radial-gradient(900px 600px at 85% 15%,rgba(120,40,190,.38),transparent 60%),radial-gradient(800px 560px at 0 100%,rgba(160,15,35,.5),transparent 60%),linear-gradient(180deg,#3a0716,#2c0a24 55%,#3a0716)}
+.s-black{background:#000}
+.s-gold{background:linear-gradient(135deg,#c99a3f,#e8c06c 45%,#f4dc9c 60%,#d6a74c)}
+.testi .eyebrow{color:#08040d}.testi .eyebrow::before,.testi .eyebrow::after{background:#08040d}
+.testi blockquote{color:#08040d;font-weight:700;max-width:22ch}.testi blockquote::before{color:#2d1470}.testi cite{color:#2d1470}
+.testi .sparkles{display:none}
+.card .soon{background:var(--goldtxt);background-size:260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 9s ease-in-out infinite;display:inline-block;padding-bottom:.2em;margin-top:1.4rem;font:500 .9rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.s-indigo{background:radial-gradient(900px 640px at 80% 20%,rgba(194,38,143,.18),transparent 60%),linear-gradient(180deg,#120a3a,#1a1260 50%,#0f0a33)}
+.sparkles{position:absolute;inset:0;z-index:1;pointer-events:none}
+.sp{position:absolute;display:block;opacity:0;background:radial-gradient(circle,#fff6cf 0 18%,transparent 60%);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:twinkle var(--d,4s) ease-in-out var(--l,0s) infinite}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:.95;transform:scale(1) rotate(45deg)}}
+/* ===== burlesque ===== */
+.bur-grid{display:grid;gap:3rem}
+@media(min-width:960px){.bur-grid{grid-template-columns:1.1fr .9fr;gap:4.5rem;align-items:center}}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.6rem 0 0}
+.chip{border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font:400 .82rem/1 var(--sans);letter-spacing:.08em;color:var(--gold-hi);background:rgba(0,0,0,.28)}
+.inside{list-style:none;margin-top:1.6rem;display:grid;gap:.9rem}
+.inside li{display:flex;gap:.9rem}.inside li::before{content:"";flex:none;width:9px;height:9px;margin-top:.62rem;background:var(--gold);transform:rotate(45deg)}
+/* ===== path (offerings) ===== */
+.cards{display:grid;gap:1.4rem;margin-top:3rem}
+@media(min-width:900px){.cards{grid-template-columns:1.25fr 1fr 1fr}}
+.card{position:relative;border:1px solid var(--line);border-radius:22px;padding:2rem 1.8rem;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(0,0,0,.35));overflow:hidden;transition:transform .35s,border-color .35s}
+.card:hover{transform:translateY(-5px);border-color:rgba(226,180,95,.65)}
+.card.photo.strong::after{background:linear-gradient(0deg,rgba(8,4,13,.9) 8%,rgba(8,4,13,.6) 40%,rgba(8,4,13,.1) 72%,transparent)}
+.card.photo.strong::before{content:"";position:absolute;left:0;right:0;top:calc(56% - 90px);height:90px;z-index:1;background:linear-gradient(180deg,transparent,#0d0716)}
+.card.photo.strong h3,.card.photo.strong p{text-shadow:0 1px 10px rgba(0,0,0,.7)}
+.card.photo.strong p{color:#efe4f6}
+.card .tag{display:inline-block;font:500 .66rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#1a0d2b;background:var(--btn);padding:.45rem .8rem;border-radius:999px;margin-bottom:1.1rem}
+.card p{color:var(--muted)}
+.card.photo{padding:0;min-height:420px;display:flex;align-items:flex-end}
+.card.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.card.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,4,13,.96) 8%,rgba(8,4,13,.55) 48%,rgba(8,4,13,.05))}
+.card.photo .in{position:relative;z-index:2;padding:2rem 1.8rem}
+.card .ico{width:44px;height:44px;margin-bottom:1.1rem;color:var(--gold)}
+/* ===== steps ===== */
+.steps{display:grid;gap:2rem;margin-top:3rem;counter-reset:s}
+@media(min-width:900px){.steps{grid-template-columns:repeat(3,1fr);gap:2.5rem}}
+.step{position:relative;padding-top:1.2rem;border-top:1px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font:italic 500 3.4rem/1 var(--serif);background:var(--goldtxt);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:.6rem}
+.step p{color:var(--muted)}
+/* ===== compose (ceremony) ===== */
+.compose{position:relative}
+.compose .m{width:100%;border-radius:12px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.compose .s{position:absolute;right:-4%;bottom:0;width:52%;border-radius:8px;border:6px solid var(--void);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+@media(max-width:600px){.compose .s{right:0}}
+/* ===== gallery ===== */
+.gal-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.gal-ctl{display:flex;gap:.6rem}
+.gal-ctl button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer;transition:background .25s;display:grid;place-items:center;padding:0}
+.gal-ctl button svg{width:22px;height:22px;display:block}
+.gal-ctl button:hover{background:rgba(226,180,95,.16)}
+.gallery{display:flex;gap:1.1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem max(1.25rem,calc((100vw - 1140px)/2)) 1.6rem;scrollbar-width:thin;scrollbar-color:var(--gold-deep) transparent}
+.gallery figure{flex:none;scroll-snap-align:center;min-width:0}
+.gallery img{height:clamp(300px,52vw,470px);width:auto;max-width:calc(100vw - 2.5rem);object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+/* ===== testimonial ===== */
+blockquote{font:italic 500 clamp(1.6rem,4vw,2.6rem)/1.32 var(--serif);max-width:28ch;margin:0 auto}
+blockquote::before{content:"\201C";display:block;font-size:5.5rem;line-height:.55;color:var(--gold);margin-bottom:1rem}
+cite{display:block;margin-top:1.6rem;font:500 .78rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-style:normal}
+/* ===== guide ===== */
+.cover{position:relative;max-width:340px;margin-inline:auto;aspect-ratio:3/4.1;border-radius:6px 16px 16px 6px;border-left:12px solid #1a0b30;background:radial-gradient(circle at 50% 30%,rgba(194,38,143,.45),transparent 60%),linear-gradient(160deg,#2f1356,#10071f);box-shadow:0 40px 80px rgba(0,0,0,.6),0 0 0 1px var(--line) inset;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1.6rem;transform:rotate(-2deg)}
+.cover img{width:46%;margin-bottom:1.3rem}
+.cover b{font:600 1.85rem/1.1 var(--serif)}
+.cover i{display:block;margin-top:.6rem;font:italic 500 1.05rem/1.3 var(--serif);color:var(--gold-hi)}
+.cover small{margin-top:1.3rem;font:500 .62rem/1.4 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+form{display:grid;gap:1rem;max-width:480px;margin-top:1.8rem}
+label{font:500 .74rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+input{width:100%;padding:1rem 1.1rem;border-radius:14px;border:1.5px solid var(--line);background:rgba(0,0,0,.4);color:var(--ink);font:inherit;min-height:54px;margin-top:.55rem}
+input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(226,180,95,.25)}
+#formMsg{min-height:1.4em;font-size:.95rem;color:var(--gold-hi)}
+/* ===== final CTA ===== */
+.final{min-height:80svh;display:flex;align-items:center;text-align:center}
+.final .bg{position:absolute;inset:0}.final .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.final .bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,4,13,.45),rgba(8,4,13,.88) 75%),linear-gradient(0deg,#08040d,transparent 30%)}
+.final .btns{justify-content:center}
+.cta-band{padding:clamp(3.5rem,7vw,5.5rem) 0}.cta-band .btns{justify-content:center}
+.social{display:flex;justify-content:center;gap:1rem;margin-top:2rem}
+.social a{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;transition:.25s}
+.social a:hover,.social a:focus-visible{background:var(--gold);color:var(--void)}
+.social svg{width:21px;height:21px}
+/* ===== footer ===== */
+footer{background:#050309;border-top:1px solid var(--line);padding:3.5rem 0 2.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+footer img{height:70px;width:auto;margin:0 auto 1.6rem}
+footer ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.8rem;margin-bottom:1.6rem}
+footer a{text-decoration:none;font:500 .74rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:.6rem 0;display:inline-block}footer a:hover{color:var(--gold)}
+footer p{margin:.5rem auto}
+/* ===== reveal ===== */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero .bg img,.gold,.sp{animation:none}
+  .js .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Nicole Gayatri, home"><img src="assets/logo-full.png" alt="Nicole Gayatri" width="900" height="418"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navList"><span class="bars"></span></button>
+    <nav aria-label="Main">
+      <ul id="navList">
+        <li><a href="#about">About</a></li>
+        <li><a href="#burlesque">Burlesque</a></li>
+        <li><a href="#ceremony">Ceremony</a></li>
+        <li><a href="#retreat">Retreat</a></li>
+        <li><a href="#immersion">Immersion</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="btn" href="#guide">Free Guide</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="bg"><img src="assets/water.jpg" alt="Nicole floating on her back in a dark jungle river, arms open, in a flowing black and gold dress" fetchpriority="high"></div>
+  <div class="sparkles" data-n="22" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow">Pleasure · Power · Purpose</span>
+    <h1><span class="gold">Come home</span><span class="gold">to your body.</span><span class="l2">Step into your radiance.</span></h1>
+    <p class="lede">Sensual movement, sacred ceremony and burlesque for women who are ready to stop pleasing everyone else and start living as themselves.</p>
+    <div class="btns">
+      <a class="btn" href="#guide">Get the Free Reset</a>
+      <a class="btn ghost" href="#burlesque">Explore Burlesque</a>
+    </div>
+  </div>
+  <div class="scrollcue" aria-hidden="true">Scroll</div>
+</section>
+
+<!-- LONGING -->
+<section class="s-oxblood" id="longing">
+  <div class="sparkles" data-n="10" aria-hidden="true"></div>
+  <div class="wrap split">
+    <div class="media reveal">
+      <div class="arch flip"><img src="assets/palm-peek.jpg" alt="Nicole peeking out from behind a large green palm frond" loading="lazy" style="object-position:70% 40%"></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Sound familiar?</span>
+      <h2 class="gold gi">You've gotten really good at being good.</h2>
+      <p class="lede">Capable. Agreeable. Put together, sister. Meanwhile your body, your pleasure and your wildness have been waiting backstage for permission.</p>
+      <ul class="truths">
+        <li>You're tired of performing for everyone else.</li>
+        <li>You miss feeling at home in your own skin.</li>
+        <li>You're ready to be truly seen.</li>
+      </ul>
+      <p class="lede" style="margin-top:1.4rem;font-style:italic">Those old stories have nothing on the divinely aligned version of you.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="s-night" id="about">
+  <div class="wrap split rev">
+    <div class="media reveal">
+      <div class="arch"><img src="assets/grass.jpg" alt="Portrait of Nicole Gayatri lying in the grass, smiling at the camera, wearing gold snake armbands" loading="lazy" style="object-position:34% 40%"></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Meet your guide</span>
+      <h2 class="gold gi">Freedom isn't found. It's practiced.</h2>
+      <p>I'm Nicole Gayatri, known on stage as Madam Tanta Lizing. Growing up, I was a rule follower, a people pleaser, a good girl. I learned early to meet everyone's needs before they were asked, and it took me years to ask myself who I really was and what I really wanted.</p>
+      <p style="margin-top:1rem">Dance, burlesque and yoga in New York and India gave me tools, but I knew nothing of the path of the priestess until I began studying with Sofiah Thom and Temple Body Arts in 2013. I learned to listen to my temple body and to express my sensuality from erotic innocence. From that place of pleasure, power and purpose, I created my own womb-healing movement practice.</p>
+      <p style="margin-top:1rem">After 30+ years as a performer and choreographer, and over a decade teaching burlesque, yoga, ceremony and movement, including at Danyasa and Envision in Costa Rica, I trust one thing: freedom is a practice. You build it with small, brave, playful, body-first movements. I'm based in New York and in Costa Rica often.</p>
+      <p style="margin-top:1rem">I'm here, sister, to hold space for you to remember your true nature, activate your highest potential and greatest YES!</p>
+      <figure class="teach"><img src="assets/yoga-arms.jpg" alt="Nicole's movement class: women seated on mats outdoors with arms raised, smiling and breathing together" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="strip" aria-label="Nicole at a glance">
+  <div class="wrap">
+    <div class="it"><b>30+</b><span>Years performing &amp; choreographing</span></div>
+    <div class="it"><b>10+</b><span>Years teaching women</span></div>
+    <div class="it"><b>2013</b><span>Began the Temple Body Arts path</span></div>
+    <div class="it"><b>Envision</b><span>Festival teacher</span></div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="s-plum cta-band" aria-label="Free Divine Alignment Reset">
+  <div class="wrap center reveal">
+    <h2 class="gold gi">Begin where you are.</h2>
+    <p class="lede">Come as you are. Seven practices to get out of your head and into your body, where your truth and power live. Free.</p>
+    <div class="btns"><a class="btn" href="#guide">Get the Free Reset</a></div>
+  </div>
+</section>
+
+<!-- BURLESQUE -->
+<section class="s-crimson" id="burlesque">
+  <div class="sparkles" data-n="18" aria-hidden="true"></div>
+  <div class="wrap bur-grid">
+    <div class="frame reveal">
+      <img src="assets/burlesque-8.jpg" alt="Eight women in feathers, fans, parasols and lingerie posing together on a velvet-curtained stage" loading="lazy">
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Featured · 10-week program</span>
+      <h2 class="gold gi">Journey into Burlesque</h2>
+      <p class="lede" style="color:var(--gold-hi);font-family:var(--serif);font-style:italic;font-size:1.6rem;line-height:1.3">Ten weeks to step into the spotlight.</p>
+      <p style="margin-top:1rem" class="lede">Move, play and get comfortable being looked at, in a room where all bodies are celebrated and never judged.</p>
+      <ul class="inside">
+        <li>Weekly sessions with Madam Tanta Lizing: movement, play and burlesque technique</li>
+        <li>Feathers, gloves, props and costume pieces provided</li>
+        <li>Discover a stage persona that is entirely your own</li>
+        <li>Finish in a vaudeville-style cabaret, if you choose to</li>
+      </ul>
+      <div class="chips"><span class="chip">No dance experience needed</span><span class="chip">All bodies welcome</span><span class="chip">Costume pieces included</span></div>
+      <p class="todo" style="margin-top:1.4rem">Next cohort dates · location · price: coming soon</p>
+      <div class="btns"><a class="btn" href="#contact">Join the Waitlist</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CEREMONY -->
+<section class="s-plum" id="ceremony">
+  <div class="sparkles" data-n="12" aria-hidden="true"></div>
+  <div class="wrap split rev">
+    <div class="media reveal">
+      <div class="compose">
+        <img class="m" src="assets/yoga-triangle.jpg" alt="A large circle of women seated on mats beneath bamboo, hands in a triangle at the third eye" loading="lazy">
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Ceremony</span>
+      <h2 class="gold gi">Sacred Ceremonies</h2>
+      <p class="lede">Gather. Breathe. Release. Remember. Sacred space, held for circles of sisters.</p>
+      <p style="margin-top:1rem">Through breath, movement, music and ritual, ceremony gives you permission to put down what you've been carrying, ask your body what it needs and feel your own power again, in the company of sisters doing the same. Rooted in Temple Body Arts.</p>
+      <p class="todo" style="margin-top:1rem">What happens · who it's for · in person or online · upcoming dates</p>
+      <div class="btns"><a class="btn" href="#contact">Learn More</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- RETREATS / OFFERINGS -->
+<section class="s-night" id="immersion">
+  <div class="wrap">
+    <div class="reveal" style="max-width:640px">
+      <span class="eyebrow">Immersion</span>
+      <h2 class="gold gi">Go Deeper.</h2>
+      <p class="lede">Retreats and personal work for women ready to go all the way in.</p>
+    </div>
+    <div class="cards reveal">
+      <article class="card photo" id="retreat">
+        <img src="assets/sunset-pose.jpg" alt="Silhouette of Nicole in a standing split on a Costa Rican beach at sunset" loading="lazy">
+        <div class="in">
+          <h3>Costa Rica Retreats</h3>
+          <p>Jungle, ocean, ritual and movement. Dates coming soon. Be the first to know.</p>
+          <div class="btns" style="margin-top:1.4rem"><a class="btn" href="#contact">Join the List</a></div>
+        </div>
+      </article>
+      <article class="card photo strong">
+        <img src="assets/cohort-mug.jpg" alt="Nicole smiling softly with a handpainted mug in hand, surrounded by potted plants in warm evening light" loading="lazy" style="height:56%;object-position:40% 40%">
+        <div class="in">
+          <h3>Divine Alignment Cohort</h3>
+          <p>Coaching and training for women growing in confidence, boundaries and self-trust, from anywhere in the world.</p>
+          <p class="soon">Coming soon</p>
+        </div>
+      </article>
+      <article class="card photo strong">
+        <img src="assets/hammock.jpg" alt="Nicole resting in a striped hammock with a plate of tropical fruit" loading="lazy" style="height:56%;object-position:50% 45%">
+        <div class="in">
+          <h3>One-on-One Guidance</h3>
+          <p>Personal work with Nicole, tailored to exactly where you are and where you're going. Choose live-in coaching or remote one-on-one sessions.</p>
+          <div class="btns" style="margin-top:1.4rem"><a class="btn" href="#contact">Yes!</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PATH / OFFERINGS -->
+<section class="s-black" id="path">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Choose your path</span>
+      <h2 class="gold gi">Three ways to begin.</h2>
+      <p class="lede">Start with the free guide. Then step in as deeply as feels right.</p>
+    </div>
+    <ol class="steps reveal" style="list-style:none">
+      <li class="step"><h3>Start small</h3><p>Download the free Divine Alignment Reset: seven simple practices to feel more like yourself, starting today.</p></li>
+      <li class="step"><h3>Join a circle</h3><p>Come to a sacred ceremony, begin Burlesque, or join a retreat and let a circle of sisters hold you as you blossom.</p></li>
+      <li class="step"><h3>Go all the way</h3><p>Immerse yourself with private guidance or a virtual cohort built for women who are committed to transformation.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="s-oxblood" id="moments" style="padding-bottom:clamp(3rem,6vw,5rem)">
+  <div class="wrap gal-head reveal">
+    <div>
+      <span class="eyebrow">Moments</span>
+      <h2 class="gold gi" style="margin-bottom:0">Life in the jungle.</h2>
+    </div>
+    <div class="gal-ctl"><button type="button" id="gPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="gNext" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+  <div class="gallery" id="gallery" tabindex="0" aria-label="Photo gallery, scroll sideways">
+    <figure><img src="assets/prism.jpg" alt="Nicole standing among tropical heliconia and banana leaves, looking up as rainbow prism light streaks across the frame" loading="lazy"></figure>
+    <figure><img src="assets/stage-teach.jpg" alt="Nicole teaching on a stage draped in orange fabric to a class in side-bend poses" loading="lazy"></figure>
+    <figure><img src="assets/ruins-group.jpg" alt="Nicole and women friends laughing together at dusk on a terrace above the sea" loading="lazy"></figure>
+    <figure><img src="assets/burlesque-11.jpg" alt="Eleven women in playful burlesque poses with fans, feathers and parasols" loading="lazy"></figure>
+    <figure><img src="assets/umbrella-baby.jpg" alt="Nicole smiling under a purple parasol, wearing a gold headchain and a flower in her hair" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="s-gold testi" style="padding:clamp(4rem,9vw,7rem) 0">
+  <div class="sparkles" data-n="10" aria-hidden="true"></div>
+  <div class="wrap center reveal">
+    <span class="eyebrow">What women say</span>
+    <blockquote>Nicole cultivates and holds sacred space for women to experience their authentic divine feminine power.</blockquote>
+    <cite>[Name placeholder], participant</cite>
+  </div>
+</section>
+
+<!-- FREE GUIDE -->
+<section class="s-indigo" id="guide">
+  <div class="sparkles" data-n="14" aria-hidden="true"></div>
+  <div class="wrap split">
+    <div class="media reveal">
+      <div class="cover" role="img" aria-label="Cover of the free guide, The Divine Alignment Reset">
+        <img src="assets/emblem.png" alt="">
+        <b class="gold">The Divine<br>Alignment Reset</b>
+        <i>7 practices to reclaim your pleasure, power &amp; personal freedom</i>
+        <small>Nicole Gayatri</small>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Free guide</span>
+      <h2 class="gold gi">Feel more like yourself, starting today.</h2>
+      <p class="lede">Seven simple practices to reconnect with your body, your boundaries and your joy. Plus occasional letters from Nicole on movement, ritual and living on your own terms.</p>
+      <form id="signup" novalidate>
+        <div><label for="fname">First name</label><input id="fname" name="first_name" autocomplete="given-name"></div>
+        <div><label for="email">Email</label><input id="email" name="email_address" type="email" autocomplete="email" required></div>
+        <button class="btn" type="submit">Send It to Me</button>
+        <p id="formMsg" role="status" aria-live="polite"></p>
+        <p class="note">No spam. Unsubscribe anytime. See the <a href="privacy.html">privacy policy</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="contact">
+  <div class="bg"><img src="assets/sunset-pose.jpg" alt="" loading="lazy"></div>
+  <div class="sparkles" data-n="16" aria-hidden="true"></div>
+  <div class="wrap center reveal">
+    <span class="eyebrow">Contact</span>
+    <h2 class="gold gi" style="font-size:clamp(2.4rem,7vw,4.8rem)">Your next chapter is waiting.</h2>
+    <p class="lede">Questions about Burlesque, a retreat, a ceremony or working together?</p>
+    <div class="btns">
+      <a class="btn" href="mailto:info@nicolegayatri.com?subject=Hello%20Nicole">Get in Touch</a>
+      <a class="btn ghost" href="#guide">Get the Free Guide</a>
+    </div>
+    <div class="social" aria-label="Follow and contact Nicole">
+      <!-- TODO: replace the # placeholders with Nicole's real social links -->
+      <a href="#" aria-label="Instagram" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="Facebook" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.6V11H8v3.5h2.5V21H14v-6.5h2.4l.6-3.5H14V9.2c0-.5.3-.7 0-.7z"/></svg></a>
+      <a href="#" aria-label="YouTube" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></a>
+      <a href="mailto:info@nicolegayatri.com" aria-label="Email Nicole"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/emblem.png" alt="" width="80" height="70">
+    <ul>
+      <li><a href="#about">About</a></li><li><a href="#burlesque">Burlesque</a></li><li><a href="#ceremony">Ceremony</a></li><li><a href="#retreat">Retreat</a></li><li><a href="#immersion">Immersion</a></li><li><a href="#guide">Free Guide</a></li>
+    </ul>
+    <p>© <span id="yr">2026</span> Nicole Gayatri. All rights reserved.</p>
+    <p id="privacy"><a href="privacy.html">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<script>
+// Paste your email provider's form action URL (e.g. Kit) between the quotes.
+// While empty, the form shows a clear "not connected" message and collects nothing.
+const FORM_ACTION = "";
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// header
+const hdr = document.getElementById('top');
+const onScroll = () => hdr.classList.toggle('solid', window.scrollY > 40);
+onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+// menu
+const btn = document.getElementById('menuBtn'), list = document.getElementById('navList');
+btn.addEventListener('click', () => {
+  const open = list.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open);
+  btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  if (open) hdr.classList.add('solid'); else onScroll();
+});
+list.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  list.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-label','Open menu');
+}));
+
+// sparkles
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.sparkles').forEach(c => {
+    const n = +c.dataset.n || 12;
+    for (let i = 0; i < n; i++) {
+      const e = document.createElement('i'); e.className = 'sp';
+      const z = 8 + Math.random() * 18;
+      e.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*100}%;width:${z}px;height:${z}px;--d:${3+Math.random()*4}s;--l:${-Math.random()*6}s`;
+      c.appendChild(e);
+    }
+  });
+}
+
+// reveal
+const els = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+  els.forEach(el => io.observe(el));
+} else els.forEach(el => el.classList.add('in'));
+
+// gallery
+const g = document.getElementById('gallery');
+const step = () => Math.max(260, g.clientWidth * .6);
+const figs = () => [...g.querySelectorAll('figure')];
+const go = d => {
+  const f = figs(), mid = g.scrollLeft + g.clientWidth/2;
+  let cur = 0, best = 1e9;
+  f.forEach((el,i) => { const c = el.offsetLeft + el.offsetWidth/2, dist = Math.abs(c-mid); if (dist < best) { best = dist; cur = i; } });
+  const n = Math.max(0, Math.min(f.length-1, cur+d)), el = f[n];
+  g.scrollTo({left: el.offsetLeft + el.offsetWidth/2 - g.clientWidth/2, behavior:'smooth'});
+};
+document.getElementById('gPrev').addEventListener('click', () => go(-1));
+document.getElementById('gNext').addEventListener('click', () => go(1));
+g.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+});
+
+// signup
+const form = document.getElementById('signup'), msg = document.getElementById('formMsg');
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const email = form.email_address.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = 'Please enter a valid email address.'; form.email_address.focus(); return; }
+  if (!FORM_ACTION) { msg.textContent = 'Preview only: the email service is not connected yet, so nothing was collected.'; return; }
+  msg.textContent = 'Sending...';
+  try {
+    await fetch(FORM_ACTION, {method:'POST', mode:'no-cors', body:new FormData(form)});
+    form.reset(); msg.textContent = 'Check your inbox. Your guide is on its way.';
+  } catch (err) { msg.textContent = 'Something went wrong. Please try again.'; }
+});
+</script>
+</body>
+</html>
